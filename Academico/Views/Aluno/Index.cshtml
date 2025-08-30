@@ -7,10 +7,11 @@
 <h1>Index</h1>
 
 <p>
-    <a asp-action="Create">Create New</a>
+    <a asp-action="Create">Cadastrar Novos Alunos</a>
 </p>
 <table class="table">
     <thead>
+        <tr>
         <tr>
             <th>
                 @Html.DisplayNameFor(model => model.Nome)
@@ -37,9 +38,9 @@
                 @Html.DisplayFor(modelItem => item.Cep)
             </td>
             <td>
-                @Html.ActionLink("Edit", "Edit", new { id=item.AlunoID }) |
-                @Html.ActionLink("Details", "Details", new { id=item.AlunoID }) |
-                @Html.ActionLink("Delete", "Delete", new { id=item.AlunoID })
+                @Html.ActionLink("Editar", "Edit", new { id=item.AlunoID }) |
+                @Html.ActionLink("Detalhes", "Details", new { id=item.AlunoID }) |
+                @Html.ActionLink("Deletar", "Delete", new { id=item.AlunoID })
             </td>
         </tr>
 }
