@@ -7,7 +7,7 @@ namespace Academico.Models
         public int AlunoID { get; set; }
         public string Nome { get; set; }
 
-        [DisplayName("e-mail")]
+        [DisplayName("E-mail")]
         public string Email { get; set; }
 
         [DisplayName("CEP")]

@@ -25,13 +25,17 @@ namespace Academico.Controllers
 
         public IActionResult Teste()
         {
-            ViewData["Nome"] = "Seu nome";
+            ViewData["Nome"] = "Bruno";
             return View();
         }
 
-        public IActionResult Sobre() => View(); 
+        public IActionResult Sobre()
+        {
+            ViewData["NomeFaculdade"] = "UniEsquina";
+            return View();
+        }
 
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
+            [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {
             return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
